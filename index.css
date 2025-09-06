@@ -1,0 +1,164 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  }
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #1a222b;
+    color: rgb(14, 230, 43);
+    padding: 15px 30px;
+    flex-wrap: wrap;
+}
+
+.logo h1 {
+    font-size: 28px;
+    letter-spacing: 2px;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+    color: #f39c12;
+}
+
+.login-btn, .signup-btn {
+    margin-left: 10px;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-btn {
+    background: #e74c3c;
+    color: white;
+}
+
+.signup-btn {
+    background: #27ae60;
+    color: white;
+}
+
+.login-btn:hover {
+    background: #c0392b;
+}
+
+.signup-btn:hover {
+    background: #1e8449;
+}
+
+.search-box select {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    margin-left: 15px;
+}
+
+ .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 20px;
+    }
+.item {
+    background: #323435;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.item img {
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.item h2 {
+    margin: 10px 0;
+    font-size: 18px;
+    color: #0f1113;
+}
+
+.item p {
+    color: #e6d9d9;
+    font-size: 14px;
+}
+
+.item:hover {
+    transform: translateY(-5px);
+}
+
+
+form {
+    background: #34acca;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 500px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+form h2 {
+    margin-bottom: 15px;
+    color: #1b222b;
+    text-align: center;
+}
+
+form input, form button {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+form input[type="file"] {
+    border: none;
+}
+
+form button {
+    background: #3498db;
+    color: white;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background: #2980b9;
+}
+
+.footers {
+  width: 100%;
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+.footers p {
+    font-size: 14px;
+}
