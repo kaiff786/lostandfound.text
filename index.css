@@ -10,7 +10,7 @@ header {
     justify-content: space-between;
     align-items: center;
     background: #1a222b;
-    color: rgb(14, 230, 43);
+    color: rgb(168, 214, 17);
     padding: 15px 30px;
     flex-wrap: wrap;
 }
@@ -53,12 +53,12 @@ header {
 }
 
 .signup-btn {
-    background: #27ae60;
+    background: #5dcd8c;
     color: white;
 }
 
 .login-btn:hover {
-    background: #c0392b;
+    background: #f41e06;
 }
 
 .signup-btn:hover {
@@ -80,11 +80,11 @@ header {
       padding: 20px;
     }
 .item {
-    background: #323435;
+    background: linear-gradient(to left, #1e8449, #516358);
     padding: 15px;
     border-radius: 10px;
     box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-    text-align: center;
+    text-align: center
     transition: transform 0.3s;
 }
 
@@ -110,7 +110,7 @@ header {
 
 
 form {
-    background: #34acca;
+    background: linear-gradient(to left, #32393f, #1e8449);
     padding: 20px;
     margin: 20px auto;
     max-width: 500px;
